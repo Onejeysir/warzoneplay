@@ -1,0 +1,7 @@
+node_modules
+
+# Secrets (clé du service d'e-mail) : ne jamais les publier
+.env
+.env.*
+
+!.env.example
